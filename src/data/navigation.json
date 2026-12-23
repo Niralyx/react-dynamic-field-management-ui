@@ -1,0 +1,27 @@
+{
+  "workspace": {
+    "name": "Orgalith",
+    "roleLabel": "Admin",
+    "plan": "Platform Engine"
+  },
+  "groups": [
+    {
+      "id": "custom-fields",
+      "label": "CUSTOM FIELDS",
+      "collapsible": false,
+      "defaultExpanded": true,
+      "items": [
+        { "id": "overview", "label": "Overview", "path": "/overview", "icon": "LayoutDashboard" },
+        { "id": "fields", "label": "All Fields", "path": "/fields", "icon": "SlidersHorizontal" },
+        { "id": "groups", "label": "Field Groups", "path": "/groups", "icon": "FolderKanban" },
+        { "id": "form-builder", "label": "Form Builder", "path": "/form-builder", "icon": "LayoutGrid" },
+        { "id": "forms", "label": "Forms & Assignments", "path": "/forms", "icon": "FileSpreadsheet" },
+        { "id": "rules", "label": "Conditional Rules", "path": "/rules", "icon": "GitBranch" },
+        { "id": "permissions", "label": "Field Permissions", "path": "/permissions", "icon": "ShieldCheck" },
+        { "id": "values", "label": "Field Values", "path": "/values", "icon": "Database" },
+        { "id": "audit", "label": "Audit History", "path": "/audit", "icon": "History" },
+        { "id": "settings", "label": "Settings", "path": "/settings", "icon": "Settings" }
+      ]
+    }
+  ]
+}
